@@ -10,6 +10,8 @@ Welcome to the microservice.webshop wiki!
 
 # Ideas
 
+- how to handle failure of service if no response? Send email?
+
 # Differences
 
 # TIL
