@@ -17,4 +17,4 @@ Welcome to the microservice.webshop wiki!
 
 # TIL
 
-- use jsonp as datatype in ajax call to allow cross domain calls or set Access-Control-Allow-Origin header true (only mozilla?)
+- use jsonp as datatype in ajax call to allow cross domain calls or set Access-Control-Allow-Origin header true (only mozilla?). This only works for get for POST use json and in nodejs set access-header to "*" and in ajax call set xhrFields = {withCredentials: true}; so cookies can be transfered!
