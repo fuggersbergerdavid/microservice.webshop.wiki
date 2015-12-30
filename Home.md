@@ -15,6 +15,8 @@ Welcome to the microservice.webshop wiki!
 - fail fast; inform user
 
 # Differences
+- latency++
+- SPA nice to seperate layers for frontend development/design
 
 # TIL
 
