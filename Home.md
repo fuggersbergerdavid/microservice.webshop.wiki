@@ -6,6 +6,7 @@ Welcome to the microservice.webshop wiki!
 - set up Kafka http://kafka.apache.org/documentation.html#quickstart
 - set up Consul http://www.consul.io/intro/getting-started/install.html
 - created nodejs.express frontend-service and added to own local git repo
+- set up zeromq http://zeromq.org/intro:get-the-software (install _pkg-config_ (already installed), _libtool_ 2.4.2-1, build-essential (already installed), autoconf 2.6.9-6, automake (already installed), uuid-dev 2.20.1-5). ./configure fails bc Crypt libsodium (https://github.com/zeromq/libzmq/issues/1556).
 
 
 
