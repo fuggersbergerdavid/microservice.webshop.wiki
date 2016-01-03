@@ -7,9 +7,9 @@ Welcome to the microservice.webshop wiki!
 - set up Consul http://www.consul.io/intro/getting-started/install.html
 - created nodejs.express frontend-service and added to own local git repo
 - 1. set up zeromq (no broker) http://zeromq.org/intro:get-the-software (install _pkg-config_ (already installed), _libtool_ 2.4.2-1, build-essential (already installed), autoconf 2.6.9-6, automake (already installed), uuid-dev 2.20.1-5).
-2. Handle ./configure fails bc Crypt libsodium (https://github.com/zeromq/libzmq/issues/1556).
-3. Rerun ldconfig with "sudo ldconfig" so that libs can be loaded.
-4. Install node module npm install zmq for services that need it and add to package.json
+ 2. Handle ./configure fails bc Crypt libsodium (https://github.com/zeromq/libzmq/issues/1556).
+ 3. Rerun ldconfig with "sudo ldconfig" so that libs can be loaded.
+ 4. Install node module npm install zmq for services that need it and add to package.json
 
 
 
