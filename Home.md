@@ -19,7 +19,7 @@ Welcome to the microservice.webshop wiki!
 - how to handle failure of service if no response? Send email?
 - fail fast; inform user
 - if user is deleted but other deletes fail no real business implication since user can not log in anymore
- -> only deprecated data in databases that can be cleaned up later?
+ -> only deprecated data in databases that can be cleaned up later? However buying more items than in stock has implications! Also user not happy when orders are canceled after some time...
 
 # Differences
 - latency++
