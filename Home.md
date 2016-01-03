@@ -24,6 +24,8 @@ Welcome to the microservice.webshop wiki!
 # Differences
 - latency++
 - SPA nice to seperate layers for frontend development/design
+- data/stream sockets and ipc sockets
+- no rollbacks/guarantees that events get delivered if service unavailable...
 
 # TIL
 
