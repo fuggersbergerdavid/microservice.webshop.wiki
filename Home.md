@@ -21,6 +21,7 @@ Welcome to the microservice.webshop wiki!
 - if user is deleted but other deletes fail no real business implication since user can not log in anymore
  -> only deprecated data in databases that can be cleaned up later? However buying more items than in stock has implications! Also user not happy when orders are canceled after some time... But each case can be handeled differently!
 - consistency: unwahrscheinlich das alle instanzen down sind eines services; consistency sollte extern gehandelt werden (parse aggregate log, make consistency service listening to all events and checking, make consistency service using aggregate log); consistency sollte nicht entscheidungen bezüglich implementierung design der ms beeinflussen (z.b. zeromq schnellste queue aber nicht verwenden da kein guarantees) -> eventually consistent. (echte consistenz in rl eh nicht vorhanden).
+- session: schwierig between ms. Aber auch mit monolith schwer wenn mehrere instanzen des services und user auf einen neuen kommt mid session...
 
 # Differences
 - latency++
