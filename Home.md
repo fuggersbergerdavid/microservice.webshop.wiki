@@ -6,6 +6,7 @@ Welcome to the microservice.webshop wiki!
 - (set up Kafka http://kafka.apache.org/documentation.html#quickstart)
 - set up Consul http://www.consul.io/intro/getting-started/install.html
  - consul agent -server -bootstrap-expect 1 -data-dir /tmp/consul was edited in tutorial to -dev on 27.12. see github update from 0.6.0 to 0.6.1!!
+ - sudo cp consul /bin
 - created nodejs.express frontend-service and added to own local git repo
 - ZeroMQ:
  1. set up zeromq (no broker) http://zeromq.org/intro:get-the-software (install _pkg-config_ (already installed), _libtool_ 2.4.2-1, build-essential (already installed), autoconf 2.6.9-6, automake (already installed), uuid-dev 2.20.1-5).
