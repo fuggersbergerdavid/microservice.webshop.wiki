@@ -17,6 +17,7 @@ Welcome to the microservice.webshop wiki!
  - consul agent -dev (ec: check with consul members; consistent: use http API or DNS interface )
  - create config folder: sudo mkdir /etc/consul.d
  - follow tutorial and create config for service 
+ - ... consul agent -dev -config-dir /etc/consul.d -ui
 
 
 
