@@ -36,6 +36,8 @@ Welcome to the microservice.webshop wiki!
 - SPA nice to seperate layers for frontend development/design
 - data/stream sockets and ipc sockets
 - no rollbacks/guarantees that events get delivered if service unavailable...
+- server session (only id in cookie) vs cookie session (also session data in cookie)
+- server knows all vs client knows all
 
 # TIL
 
