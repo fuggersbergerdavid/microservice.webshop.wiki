@@ -19,9 +19,14 @@ Welcome to the microservice.webshop wiki!
  - follow tutorial and create config for service 
  - ... consul agent -dev -config-dir /etc/consul.d -ui
 - set up Kubernetes http://kubernetes.io/v1.1/docs/getting-started-guides/vagrant.html:
- - set up vagrant 1.8.1 
- - set up virtualbox 4.3.28
+ - set up vagrant 1.8.1 (.deb)
+ - set up virtualbox 4.3.28 (.deb)
+  - download and install .deb
+  - sudo adduser $USER vboxusers (https://wiki.ubuntuusers.de/VirtualBox/Installation/#Nacharbeit-Benutzer-der-Gruppe-hinzufuegen)
+  - newgrp - vboxusers
  - follow tutorial
+  - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session)
+  - curl -sS https://get.k8s.io | bash (in directory you want kubernetes)
 
 
 
