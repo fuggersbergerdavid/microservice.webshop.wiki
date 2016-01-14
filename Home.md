@@ -21,12 +21,14 @@ Welcome to the microservice.webshop wiki!
 - set up Kubernetes http://kubernetes.io/v1.1/docs/getting-started-guides/vagrant.html:
  - set up vagrant 1.8.1 (.deb)
  - set up virtualbox 4.3.28 (.deb)
-   - download and install .deb
-   - sudo adduser $USER vboxusers
-   - newgrp - vboxusers
+    * download and install .deb
+    * sudo adduser $USER vboxusers (https://wiki.ubuntuusers.de/VirtualBox/Installation/#Nacharbeit-Benutzer-der-Gruppe-hinzufuegen)
+    * newgrp - vboxusers
+    * go to bios settings (enter -> bios), security->virtualisation: make sure vt-x and vt-d (?) are enabled!
  - follow tutorial
   - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session)
   - curl -sS https://get.k8s.io | bash (in directory you want kubernetes)
+  - test and list minion nodes with: ./cluster/kubectl.sh get nodes
 
 
 
