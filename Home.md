@@ -22,9 +22,9 @@ Welcome to the microservice.webshop wiki!
  - set up vagrant 1.8.1 (.deb)
  - set up virtualbox 4.3.28 (.deb)
    - download and install .deb
-   - sudo adduser $USER vboxusers (https://wiki.ubuntuusers.de/VirtualBox/Installation/#Nacharbeit-Benutzer-der-Gruppe-hinzufuegen)
+   - sudo adduser $USER vboxusers
    - newgrp - vboxusers
-- follow tutorial
+ - follow tutorial
   - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session)
   - curl -sS https://get.k8s.io | bash (in directory you want kubernetes)
 
