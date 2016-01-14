@@ -29,6 +29,8 @@ Welcome to the microservice.webshop wiki!
   - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session)
   - curl -sS https://get.k8s.io | bash (in directory you want kubernetes)
   - test and list minion nodes with: ./cluster/kubectl.sh get nodes
+  - view withkubernetes ui or cockpit
+  - list pods: ./cluster/kubectl.sh get pods; list services: ./cluster/kubectl.sh get services; list replication manager: ./cluster/kubectl.sh get replicationcontrollers
 
 
 
