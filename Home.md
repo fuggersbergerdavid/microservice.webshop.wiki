@@ -18,6 +18,10 @@ Welcome to the microservice.webshop wiki!
  - create config folder: sudo mkdir /etc/consul.d
  - follow tutorial and create config for service 
  - ... consul agent -dev -config-dir /etc/consul.d -ui
+- set up Kubernetes http://kubernetes.io/v1.1/docs/getting-started-guides/vagrant.html:
+ - set up vagrant 1.8.1 
+ - set up virtualbox 4.3.28
+ - follow tutorial
 
 
 
