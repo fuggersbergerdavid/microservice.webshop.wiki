@@ -27,10 +27,29 @@ Welcome to the microservice.webshop wiki!
     * go to bios settings (enter -> bios), security->virtualisation: make sure vt-x and vt-d (?) are enabled!
  - follow tutorial
   - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session)
-  - curl -sS https://get.k8s.io | bash (in directory you want kubernetes)
+  - curl -sS https://get.k8s.io | bash (in directory you want kubernetes) || ./cluster/kube-up.sh
   - test and list minion nodes with: ./cluster/kubectl.sh get nodes
   - view withkubernetes ui or cockpit
   - list pods: ./cluster/kubectl.sh get pods; list services: ./cluster/kubectl.sh get services; list replication manager: ./cluster/kubectl.sh get replicationcontrollers
+- set up Docker 1.9.1-0~trusty (https://docs.docker.com/engine/installation/ubuntulinux/)
+- dockerize services (https://docs.docker.com/engine/examples/nodejs_web_app/)
+ - all in repo: touch Dockerfile
+ - nano Dockerfile and follow tutorial
+ - sudo docker build -t frontend-service-centos .
+ - sudo docker images
+ - sudo docker run -p 49160:3000 -d frontend-service-centos
+ - sudo docker ps
+ - sudo docker logs 09663fbf67bf
+ - curl -i localhost:49160
+ - ( sudo docker commit 09663fbf67bf frontend-service-centos (http://www.jamescoyle.net/how-to/1512-export-and-import-a-docker-image-between-nodes)
+ - sudo docker save frontend-service-centos > /tmp/frontend-service-centos.tar
+ - sudo docker load -i /tmp/frontend-service-centos.tar (http://stackoverflow.com/questions/30400793/deploying-local-docker-image-dockerfile-as-local-kubernetes-pod) )
+ - sudo docker tag 06669ff7db5c fdavid/frontend-service-centos:latest
+ - sudo docker login (register https://hub.docker.com/)
+ - sudo docker push fdavid/frontend-service-centos
+- deploy on kubernetes
+ - create frontend-service.yaml
+ - ./cluster/kubectl.sh create -f ./frontend-service.yaml
 
 
 
