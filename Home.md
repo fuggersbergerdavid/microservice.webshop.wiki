@@ -26,11 +26,14 @@ Welcome to the microservice.webshop wiki!
     * newgrp - vboxusers
     * go to bios settings (enter -> bios), security->virtualisation: make sure vt-x and vt-d (?) are enabled!
  - follow tutorial
-  - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session)
+  - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session); (set ENV['NUM_MINIONS']. It defaults to 1)
   - curl -sS https://get.k8s.io | bash (in directory you want kubernetes) || ./cluster/kube-up.sh
   - test and list minion nodes with: ./cluster/kubectl.sh get nodes
   - view withkubernetes ui or cockpit
   - list pods: ./cluster/kubectl.sh get pods; list services: ./cluster/kubectl.sh get services; list replication manager: ./cluster/kubectl.sh get replicationcontrollers
+  - dont use "vagrant halt" to stop cluster! always use ./cluster/kube-down.sh! Fix this in docu
+  - DEBUG: to see what has happened/debug ./cluster/kubectl.sh get events, ./cluster/validate-cluster.sh 
+   - login nodes and view logs: vagrant ssh minion-1 , check logs sudo cat /var/log/salt/minion
 - set up Docker 1.9.1-0~trusty (https://docs.docker.com/engine/installation/ubuntulinux/)
 - dockerize services (https://docs.docker.com/engine/examples/nodejs_web_app/)
  - all in repo: touch Dockerfile
