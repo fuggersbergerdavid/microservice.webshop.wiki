@@ -26,7 +26,7 @@ Welcome to the microservice.webshop wiki!
     * newgrp - vboxusers
     * go to bios settings (enter -> bios), security->virtualisation: make sure vt-x and vt-d (?) are enabled!
  - follow tutorial
-  - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session)
+  - export KUBERNETES_PROVIDER=vagrant (permanently do this in .bashrc or .profile otherwise only session); (set ENV['NUM_MINIONS']. It defaults to 1)
   - curl -sS https://get.k8s.io | bash (in directory you want kubernetes) || ./cluster/kube-up.sh
   - test and list minion nodes with: ./cluster/kubectl.sh get nodes
   - view withkubernetes ui or cockpit
