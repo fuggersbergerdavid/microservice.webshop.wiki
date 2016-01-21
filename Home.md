@@ -55,6 +55,7 @@ Welcome to the microservice.webshop wiki!
  - ./cluster/kubectl.sh create -f ./frontend-service-service.yaml
  - ./cluster/kubectl.sh create -f ./frontend-service-pod.yaml
  - ./cluster/kubectl.sh create -f ./frontend-service-rc.yaml
+  - ./cluster/kubectl.sh expose pod frontend-service-pod --port=4444 --target-port=3000 --name=frontend --external-ip=10.245.1.3 (minion ip)
  - ./cluster/kubectl.sh describe pods
  - ./cluster/kubectl.sh describe services (see if ips match)
 
