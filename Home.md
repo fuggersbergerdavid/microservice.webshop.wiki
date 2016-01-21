@@ -51,10 +51,10 @@ Welcome to the microservice.webshop wiki!
  - sudo docker login (register https://hub.docker.com/)
  - sudo docker push fdavid/frontend-service-centos
 - deploy on kubernetes
- - create frontend-service- pod / service / rc .yaml
+ - make frontend-service- pod / service / rc .yaml
  - ./cluster/kubectl.sh create -f ./frontend-service-service.yaml
  - ./cluster/kubectl.sh create -f ./frontend-service-pod.yaml
- - ./cluster/kubectl.sh create -f ./frontend-service-replication.yaml
+ - ./cluster/kubectl.sh create -f ./frontend-service-rc.yaml
  - ./cluster/kubectl.sh describe pods
  - ./cluster/kubectl.sh describe services (see if ips match)
 
