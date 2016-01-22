@@ -44,9 +44,9 @@ Welcome to the microservice.webshop wiki!
  - sudo docker ps
  - sudo docker logs 09663fbf67bf
  - curl -i localhost:49160
- - ( sudo docker commit 09663fbf67bf frontend-service-centos (http://www.jamescoyle.net/how-to/1512-export-and-import-a-docker-image-between-nodes)
+ - [ sudo docker commit 09663fbf67bf frontend-service-centos (http://www.jamescoyle.net/how-to/1512-export-and-import-a-docker-image-between-nodes)
  - sudo docker save frontend-service-centos > /tmp/frontend-service-centos.tar
- - sudo docker load -i /tmp/frontend-service-centos.tar (http://stackoverflow.com/questions/30400793/deploying-local-docker-image-dockerfile-as-local-kubernetes-pod) )
+ - sudo docker load -i /tmp/frontend-service-centos.tar (http://stackoverflow.com/questions/30400793/deploying-local-docker-image-dockerfile-as-local-kubernetes-pod) ]
  - sudo docker tag 06669ff7db5c fdavid/frontend-service-centos:latest
  - sudo docker login (register https://hub.docker.com/)
  - sudo docker push fdavid/frontend-service-centos
@@ -58,18 +58,15 @@ Welcome to the microservice.webshop wiki!
   - ./cluster/kubectl.sh expose pod frontend-service-pod --port=4444 --target-port=3000 --name=frontend --external-ip=10.245.1.3 (minion ip)
  - ./cluster/kubectl.sh describe pods
  - ./cluster/kubectl.sh describe services (see if ips match)
-- dockerize Mysql databases 
+- [dockerize Mysql databases 
  - create db folders (db-account-service ...)
  - all in repo: touch Dockerfile
  - nano Dockerfile add 5.6 Dockerfile + entrypoint.sh https://hub.docker.com/_/mysql/ and add mysql statements
  - sudo docker build -t fdavid/db-account-service:latest .
- - sudo docker images
- - sudo docker run -p 49160:3306 -d db-account-service
- - sudo docker ps
- - sudo docker logs 09663fbf67bf
- - curl -i localhost:49160
- - sudo docker login (register https://hub.docker.com/)
- - sudo docker push fdavid/db-account-service
+ - sudo docker images ]
+- make db- pod / service .yaml with persitent volume
+ - make .yamls https://cloud.google.com/container-engine/docs/tutorials/persistent-disk/ for db
+ - make .yamls for volume and claim http://kubernetes.io/v1.1/docs/user-guide/persistent-volumes.html
 
 
 
