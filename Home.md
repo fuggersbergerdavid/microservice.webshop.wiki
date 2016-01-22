@@ -58,6 +58,18 @@ Welcome to the microservice.webshop wiki!
   - ./cluster/kubectl.sh expose pod frontend-service-pod --port=4444 --target-port=3000 --name=frontend --external-ip=10.245.1.3 (minion ip)
  - ./cluster/kubectl.sh describe pods
  - ./cluster/kubectl.sh describe services (see if ips match)
+- dockerize Mysql databases 
+ - create db folders (db-account-service ...)
+ - all in repo: touch Dockerfile
+ - nano Dockerfile add 5.6 Dockerfile + entrypoint.sh https://hub.docker.com/_/mysql/ and add mysql statements
+ - sudo docker build -t fdavid/db-account-service:latest .
+ - sudo docker images
+ - sudo docker run -p 49160:3306 -d db-account-service
+ - sudo docker ps
+ - sudo docker logs 09663fbf67bf
+ - curl -i localhost:49160
+ - sudo docker login (register https://hub.docker.com/)
+ - sudo docker push fdavid/db-account-service
 
 
 
