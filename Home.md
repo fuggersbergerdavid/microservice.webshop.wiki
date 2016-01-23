@@ -80,6 +80,7 @@ Welcome to the microservice.webshop wiki!
 - consistency: unwahrscheinlich das alle instanzen down sind eines services; consistency sollte extern gehandelt werden (parse aggregate log, make consistency service listening to all events and checking, make consistency service using aggregate log); consistency sollte nicht entscheidungen bezüglich implementierung design der ms beeinflussen (z.b. zeromq schnellste queue aber nicht verwenden da kein guarantees) -> eventually consistent. (echte consistenz in rl eh nicht vorhanden).
 - session: schwierig between ms. Aber auch mit monolith schwer wenn mehrere instanzen des services und user auf einen neuen kommt mid session...
 - Consul agent register on startup https://www.npmjs.com/package/consul
+- small teams + ownership motivate (http://gingearstudio.com/why-i-quit-my-dream-job-at-ubisoft)
 
 # Differences
 - latency++
