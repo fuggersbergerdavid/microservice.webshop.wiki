@@ -38,7 +38,8 @@ Welcome to the microservice.webshop wiki!
 - set up Docker 1.9.1-0~trusty (https://docs.docker.com/engine/installation/ubuntulinux/)
 - dockerize services (https://docs.docker.com/engine/examples/nodejs_web_app/)
  - all in repo: touch Dockerfile
- - nano Dockerfile and follow tutorial + install zeromq https://github.com/JustinTulloss/zeromq.node/issues/225 , https://hub.docker.com/r/zapier/nodejs/~/dockerfile/ (dont use his repo), npm issue http://stackoverflow.com/questions/21168141/cannot-install-packages-using-node-package-manager-in-ubuntu
+ - nano Dockerfile and follow tutorial + install zeromq https://github.com/JustinTulloss/zeromq.node/issues/225 , https://hub.docker.com/r/zapier/nodejs/~/dockerfile/ (dont use his repo), npm issue http://stackoverflow.com/questions/21168141/cannot-install-packages-using-node-package-manager-in-ubuntu,
+https://gist.github.com/thom-nic/724a2af410e90a654e35
  - sudo docker build -t frontend-service-centos .
  - sudo docker images
  - sudo docker run -p 49160:3000 -d frontend-service-centos
