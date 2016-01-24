@@ -31,7 +31,7 @@ Welcome to the microservice.webshop wiki!
   - test and list minion nodes with: ./cluster/kubectl.sh get nodes
   - view withkubernetes ui or cockpit
   - list pods: ./cluster/kubectl.sh get pods; list services: ./cluster/kubectl.sh get services; list replication manager: ./cluster/kubectl.sh get replicationcontrollers
-  - dont use "vagrant halt" to stop cluster! always use ./cluster/kube-down.sh! Fix this in docu
+  - dont use "vagrant halt" to stop cluster! always use ./cluster/kube-down.sh (for clean state vagrant destroy -> vagrant box remove)! Fix this in docu
   - DEBUG: to see what has happened/debug ./cluster/kubectl.sh get events, ./cluster/validate-cluster.sh 
    - login nodes and view logs: vagrant ssh minion-1 , check logs sudo cat /var/log/salt/minion
    - see newest issues https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen
