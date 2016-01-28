@@ -69,6 +69,11 @@ http://stackoverflow.com/questions/tagged/kubernetes
 - make db- pod / service .yaml with persitent volume
  - make .yamls https://cloud.google.com/container-engine/docs/tutorials/persistent-disk/ for db
  - make .yamls for volume and claim http://kubernetes.io/v1.1/docs/user-guide/persistent-volumes.html
+ - install nsf-utils on minion: vagrant ssh minion-1 -> sudo yum install nfs-utils nfs-utils-lib (https://github.com/kubernetes/kubernetes/issues/15668 , https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-centos-6)
+ - create pv: ./cluster/kubectl.sh create -f ./persistent-volume-create.yaml
+ - create claim: ./cluster/kubectl.sh create -f ./persistent-volume-claim.yaml
+ - create service
+ - create pod 
 
 
 
