@@ -60,6 +60,7 @@ http://stackoverflow.com/questions/tagged/kubernetes
   - [ ./cluster/kubectl.sh expose pod frontend-service-pod --port=4444 --target-port=3000 --name=frontend --external-ip=10.245.1.3 (minion ip) ]
  - ./cluster/kubectl.sh expose service frontend-service-service --port=3000 --target-port=3000 --name=frontend-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh expose service account-service-service --port=3002 --target-port=3002 --name=account-expose --external-ip=10.245.1.3
+ - ./cluster/kubectl.sh expose service order-service-service --port=3003 --target-port=3003 --name=order-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh describe pods
  - ./cluster/kubectl.sh describe services (see if ips match)
 - [dockerize Mysql databases 
