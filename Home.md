@@ -74,6 +74,7 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - create claim: ./cluster/kubectl.sh create -f ./persistent-volume-claim.yaml
  - create service
  - create pod 
+ - vagrant ssh minion-1 -> sudo docker ps -> sudo docker logs d1603b116ba4 -> sudo docker exec -it d1603b116ba4 bash -> mysql -ppw -> create db...
 
 
 
