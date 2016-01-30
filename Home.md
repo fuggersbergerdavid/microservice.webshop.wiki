@@ -36,6 +36,7 @@ Welcome to the microservice.webshop wiki!
    - login nodes and view logs: vagrant ssh minion-1 , check logs sudo cat /var/log/salt/minion
    - see newest issues https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen, 
 http://stackoverflow.com/questions/tagged/kubernetes
+   - debug tips: https://access.redhat.com/documentation/en/red-hat-enterprise-linux-atomic-host/7/getting-started-with-containers/chapter-4-troubleshooting-kubernetes
 - set up Docker 1.9.1-0~trusty (https://docs.docker.com/engine/installation/ubuntulinux/)
 - dockerize services (https://docs.docker.com/engine/examples/nodejs_web_app/)
  - all in repo: touch Dockerfile
