@@ -34,6 +34,7 @@ Welcome to the microservice.webshop wiki!
   - dont use "vagrant halt" to stop cluster! always use ./cluster/kube-down.sh (for clean state vagrant destroy -> vagrant box remove)! Fix this in docu
   - DEBUG: to see what has happened/debug ./cluster/kubectl.sh get events, ./cluster/validate-cluster.sh 
    - login nodes and view logs: vagrant ssh minion-1 , check logs sudo cat /var/log/salt/minion
+   , sudo journalctl -r -u kubelet
    - see newest issues https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen, 
 http://stackoverflow.com/questions/tagged/kubernetes
    - debug tips: https://access.redhat.com/documentation/en/red-hat-enterprise-linux-atomic-host/7/getting-started-with-containers/chapter-4-troubleshooting-kubernetes
