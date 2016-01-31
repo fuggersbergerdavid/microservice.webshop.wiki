@@ -61,8 +61,10 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - ./cluster/kubectl.sh create -f ./frontend-service-rc.yaml
   - [ ./cluster/kubectl.sh expose pod frontend-service-pod --port=4444 --target-port=3000 --name=frontend --external-ip=10.245.1.3 (minion ip) ]
  - ./cluster/kubectl.sh expose service frontend-service --port=3000 --target-port=3000 --name=frontend-expose --external-ip=10.245.1.3
+ - ./cluster/kubectl.sh expose service product-service --port=3001 --target-port=3001 --name=product-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh expose service account-service --port=3002 --target-port=3002 --name=account-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh expose service order-service --port=3003 --target-port=3003 --name=order-expose --external-ip=10.245.1.3
+ - ./cluster/kubectl.sh expose service shoppingcart-service --port=3004 --target-port=3004 --name=shoppingcart-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh describe pods
  - ./cluster/kubectl.sh describe services (see if ips match)
 - [dockerize Mysql databases 
