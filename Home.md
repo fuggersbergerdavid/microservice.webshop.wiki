@@ -84,8 +84,10 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - create service
  - create pod 
  - vagrant ssh minion-1 -> sudo docker ps -> sudo docker logs d1603b116ba4 -> sudo docker exec -it d1603b116ba4 bash -> mysql -ppw -> create db...
-- setup ELK
- - kibana custom build bc vanilla alpina no dns support and kibana 4.3.0 changes in variable name; dont use ENTRYPOINT in dockerfile it is reserved for parent script!
+- setup ELK (https://github.com/pires/kubernetes-elk-cluster)
+ - first do https://github.com/pires/kubernetes-elasticsearch-cluster
+ - some changes have to be made: ports, make pod instead replication controller, change some images bc old version etc
+ - kibana custom build bc vanilla alpina no dns support and kibana 4.3.0 changes in variable name; dont use ENTRYPOINT in dockerfile it is reserved for parent script!; chmod 777 /run.sh
  - ./cluster/kubectl.sh expose service kibana --port=5601 --target-port=5601 --name=kibana-expose --external-ip=10.245.1.4
 
 
