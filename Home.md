@@ -85,12 +85,26 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - create pod 
  - vagrant ssh minion-1 -> sudo docker ps -> sudo docker logs d1603b116ba4 -> sudo docker exec -it d1603b116ba4 bash -> mysql -ppw -> create db...
 - setup ELK (https://github.com/pires/kubernetes-elk-cluster)
- - first do https://github.com/pires/kubernetes-elasticsearch-cluster
+ - first do E https://github.com/pires/kubernetes-elasticsearch-cluster
+  - ./cluster/kubectl.sh create -f service-account.yaml
+  - ./cluster/kubectl.sh create -f es-discovery-svc.yaml
+  - ./cluster/kubectl.sh create -f es-svc.yaml
+  - ./cluster/kubectl.sh create -f es-master-rc.yaml (wait)
+  - ./cluster/kubectl.sh create -f es-client-rc.yaml (wait)
+  - ./cluster/kubectl.sh create -f es-data-rc.yaml (wait)
+ - then LK
+  - ./cluster/kubectl.sh create -f service-account-elk.yaml
+  - ./cluster/kubectl.sh create -f logstash-service.yaml
+  - ./cluster/kubectl.sh create -f logstash-controller.yaml
+  - ./cluster/kubectl.sh create -f kibana-service.yaml
+  - ./cluster/kubectl.sh create -f kibana-pod.yaml
  - some changes have to be made: ports, make pod instead replication controller, change some images bc old version etc
  - kibana custom build bc vanilla alpina no dns support and kibana 4.3.0 changes in variable name; dont use ENTRYPOINT in dockerfile it is reserved for parent script!; chmod 777 /run.sh; change pod to allwayspull;
  - ./cluster/kubectl.sh expose service kibana --port=5601 --target-port=5601 --name=kibana-expose --external-ip=10.245.1.4
  - ./cluster/kubectl.sh expose service elasticsearch --port=9200 --target-port=9200 --name=elasticsearch-expose --external-ip=10.245.1.4
 - setup Prometheus (https://github.com/kubernetes/contrib/tree/master/prometheus)
+ - ./cluster/kubectl.sh create -f contrib/prometheus/prometheus-all.json
+ - ./cluster/kubectl.sh create -f ./prometheus-service.json
  - ./cluster/kubectl.sh expose service prometheus --port=9090 --target-port=9090 --port=3000 --target-port=3000 --name=prometheus-expose --external-ip=10.245.1.3
 
 
