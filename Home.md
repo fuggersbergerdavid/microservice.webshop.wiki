@@ -84,6 +84,9 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - create service
  - create pod 
  - vagrant ssh minion-1 -> sudo docker ps -> sudo docker logs d1603b116ba4 -> sudo docker exec -it d1603b116ba4 bash -> mysql -ppw -> create db...
+- setup ELK
+ - 
+ - ./cluster/kubectl.sh expose service kibana --port=5601 --target-port=5601 --name=kibana-expose --external-ip=10.245.1.4
 
 
 
