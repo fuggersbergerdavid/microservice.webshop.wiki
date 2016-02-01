@@ -90,6 +90,8 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - kibana custom build bc vanilla alpina no dns support and kibana 4.3.0 changes in variable name; dont use ENTRYPOINT in dockerfile it is reserved for parent script!; chmod 777 /run.sh; change pod to allwayspull;
  - ./cluster/kubectl.sh expose service kibana --port=5601 --target-port=5601 --name=kibana-expose --external-ip=10.245.1.4
  - ./cluster/kubectl.sh expose service elasticsearch --port=9200 --target-port=9200 --name=elasticsearch-expose --external-ip=10.245.1.4
+- setup Prometheus (https://github.com/kubernetes/contrib/tree/master/prometheus)
+ - ./cluster/kubectl.sh expose service prometheus --port=9090 --target-port=9090 --name=prometheus-expose --external-ip=10.245.1.3
 
 
 
