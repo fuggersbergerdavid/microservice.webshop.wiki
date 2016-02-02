@@ -105,7 +105,7 @@ http://stackoverflow.com/questions/tagged/kubernetes
 - setup Prometheus (https://github.com/kubernetes/contrib/tree/master/prometheus)
  - ./cluster/kubectl.sh create -f contrib/prometheus/prometheus-all.json
  - ./cluster/kubectl.sh create -f ./prometheus-service.json
- - ./cluster/kubectl.sh expose service prometheus --port=9090 --target-port=9090 --port=3000 --target-port=3000 --name=prometheus-expose --external-ip=10.245.1.3
+ - ./cluster/kubectl.sh expose service prometheus --port=9090 --target-port=9090 --name=prometheus-expose --external-ip=10.245.1.3
 
 
 
