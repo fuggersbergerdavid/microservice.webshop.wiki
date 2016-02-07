@@ -104,7 +104,9 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - ./cluster/kubectl.sh expose service elasticsearch --port=9200 --target-port=9200 --name=elasticsearch-expose --external-ip=10.245.1.4
 - setup logstash-forwarder (https://github.com/pires/docker-logstash-forwarder)
  - modify ms Dockerfiles (needs runit, musl, config, certs, binaries etc)
- - logstash forwarder needs .cert generated with name of logstash-service; logstash needs .cert and .key https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
+ - logstash forwarder needs .cert generated with name of logstash-service; logstash needs .cert and .key 
+https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
+ - make cert & key: openssl req -x509  -batch -nodes -newkey rsa:2048 -keyout lumberjack.key -out lumberjack.crt -subj /CN=logstash
 - setup Prometheus (https://github.com/kubernetes/contrib/tree/master/prometheus)
  - ./cluster/kubectl.sh create -f contrib/prometheus/prometheus-all.json
  - ./cluster/kubectl.sh create -f ./prometheus-service.json
