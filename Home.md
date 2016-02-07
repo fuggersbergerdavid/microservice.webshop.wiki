@@ -107,6 +107,7 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - logstash forwarder needs .cert generated with name of logstash-service; logstash needs .cert and .key 
 https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
  - make cert & key: openssl req -x509  -batch -nodes -newkey rsa:2048 -keyout lumberjack.key -out lumberjack.crt -subj /CN=logstash
+ - CMD in dockerfile only one arg -> RUN in dev but better supervisor http://blog.trifork.com/2014/03/11/using-supervisor-with-docker-to-manage-processes-supporting-image-inheritance/
 - setup Prometheus (https://github.com/kubernetes/contrib/tree/master/prometheus)
  - ./cluster/kubectl.sh create -f contrib/prometheus/prometheus-all.json
  - ./cluster/kubectl.sh create -f ./prometheus-service.json
