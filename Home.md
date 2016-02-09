@@ -94,8 +94,8 @@ http://stackoverflow.com/questions/tagged/kubernetes
   - ./cluster/kubectl.sh create -f es-data-rc.yaml (wait)
  - then LK
   - ./cluster/kubectl.sh create -f service-account-elk.yaml
-  - ./cluster/kubectl.sh create -f logstash-service.yaml
-  - ./cluster/kubectl.sh create -f logstash-controller.yaml
+  - ./cluster/kubectl.sh create -f logstash-service-service.yaml
+  - ./cluster/kubectl.sh create -f logstash-service-pod.yaml
   - ./cluster/kubectl.sh create -f kibana-service.yaml
   - ./cluster/kubectl.sh create -f kibana-pod.yaml
  - some changes have to be made: ports, make pod instead replication controller, change some images bc old version etc
@@ -107,6 +107,7 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - logstash forwarder needs .cert generated with name of logstash-service; logstash needs .cert and .key 
 https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
  - make cert & key: openssl req -x509  -batch -nodes -newkey rsa:2048 -keyout lumberjack.key -out lumberjack.crt -subj /CN=logstash
+ - edit: dont use logstash-forwarder bc certificate hell. Use successor filebeat!
  - CMD in dockerfile only one arg -> RUN in dev? better supervisor that spawns deamons http://blog.trifork.com/2014/03/11/using-supervisor-with-docker-to-manage-processes-supporting-image-inheritance/
 - setup Prometheus (https://github.com/kubernetes/contrib/tree/master/prometheus)
  - ./cluster/kubectl.sh create -f contrib/prometheus/prometheus-all.json
