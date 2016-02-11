@@ -109,9 +109,14 @@ https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
  - make cert & key: openssl req -x509  -batch -nodes -newkey rsa:2048 -keyout lumberjack.key -out lumberjack.crt -subj /CN=logstash
  - edit: dont use logstash-forwarder bc certificate hell. Use successor filebeat!
  - CMD in dockerfile only one arg -> RUN in dev? better supervisor that spawns deamons http://blog.trifork.com/2014/03/11/using-supervisor-with-docker-to-manage-processes-supporting-image-inheritance/
-- setup Prometheus (https://github.com/kubernetes/contrib/tree/master/prometheus)
- - ./cluster/kubectl.sh create -f contrib/prometheus/prometheus-all.json
- - ./cluster/kubectl.sh create -f ./prometheus-service.json
+- setup Prometheus (https://github.com/kubernetes/contrib/tree/master/prometheus bzw https://hub.docker.com/r/fabric8/prometheus-kubernetes/tags/)
+ - [./cluster/kubectl.sh create -f contrib/prometheus/prometheus-all.json
+ - ./cluster/kubectl.sh create -f ./prometheus-service.json ]
+ - create own prometheus config and .alerts, disable tls otherwise certificate error
+ - ./cluster/kubectl.sh create -f prometheus-service-service.yaml
+ - ./cluster/kubectl.sh create -f prometheus-service-pod.yaml
+ - ./cluster/kubectl.sh create -f grafana-service-service.yaml
+ - ./cluster/kubectl.sh create -f grafana-service-pod.yaml
  - ./cluster/kubectl.sh expose service prometheus --port=9090 --target-port=9090 --name=prometheus-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh expose service grafana --port=9999 --target-port=3000 --name=grafana-expose --external-ip=10.245.1.3
 
