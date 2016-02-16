@@ -120,6 +120,7 @@ https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
  - ./cluster/kubectl.sh create -f grafana-service-pod.yaml
  - ./cluster/kubectl.sh expose service prometheus --port=9090 --target-port=9090 --name=prometheus-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh expose service grafana --port=9999 --target-port=3000 --name=grafana-expose --external-ip=10.245.1.3
+- performance test with pylot (http://www.pylot.org/gettingstarted.html)
 
 
 
