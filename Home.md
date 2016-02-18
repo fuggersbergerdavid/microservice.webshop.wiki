@@ -67,6 +67,8 @@ http://stackoverflow.com/questions/tagged/kubernetes
  - ./cluster/kubectl.sh expose service account-service --port=3002 --target-port=3002 --name=account-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh expose service order-service --port=3003 --target-port=3003 --name=order-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh expose service shoppingcart-service --port=3004 --target-port=3004 --name=shoppingcart-expose --external-ip=10.245.1.3
+ - ./cluster/kubectl.sh expose service monolith-service --port=6666 --target-port=3000 --name=monolith-expose --external-ip=10.245.1.3
+
  - ./cluster/kubectl.sh describe pods
  - ./cluster/kubectl.sh describe services (see if ips match)
 - [dockerize Mysql databases 
