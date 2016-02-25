@@ -125,6 +125,8 @@ https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
   - pylot (http://www.pylot.org/gettingstarted.html)
   - siege (https://www.joedog.org/siege-home/)
   - jmeter (http://jmeter.apache.org/)
+- e2e test with
+  - CasperJS (http://casperjs.org/)
 
 
 
