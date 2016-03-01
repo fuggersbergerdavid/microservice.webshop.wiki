@@ -127,6 +127,10 @@ https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
   - jmeter (http://jmeter.apache.org/)
 - e2e test with
   - CasperJS (http://casperjs.org/)
+  - casperjs test e2e-test.js
+- document with
+  - swagger (http://swagger.io/)
+  - http-server swagger-editor
 
 
 
