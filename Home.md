@@ -125,7 +125,7 @@ https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
  - npm install in node_modules from services (https://www.npmjs.com/package/prometheus-client)
  - setup client on port 9090; set metric name with namespace metric and label; make route for get /metric
  - export port 9090 in dockerfile
- - in kubernetes allow services to be scraped with setting annotations in service.yamls (http://fabric8.io/guide/annotations.html#management-annotations) 
+ - in kubernetes allow services to be scraped with setting annotations in service.yamls (http://fabric8.io/guide/annotations.html#management-annotations); set scrape port 9090 in service.yamls
 - performance test with 
   - pylot (http://www.pylot.org/gettingstarted.html)
   - siege (https://www.joedog.org/siege-home/)
