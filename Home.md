@@ -121,6 +121,11 @@ https://github.com/elastic/logstash-forwarder#important-tlsssl-certificate-notes
  - ./cluster/kubectl.sh create -f grafana-service-pod.yaml
  - ./cluster/kubectl.sh expose service prometheus --port=9090 --target-port=9090 --name=prometheus-expose --external-ip=10.245.1.3
  - ./cluster/kubectl.sh expose service grafana --port=9999 --target-port=3000 --name=grafana-expose --external-ip=10.245.1.3
+- setup prometheus client to expose metrics from microservices
+ - npm install in node_modules from services (https://www.npmjs.com/package/prometheus-client)
+ - setup client on port 9090; set metric name with namespace metric and label; make route for get /metric
+ - export port 9090 in dockerfile
+ - in kubernetes allow services to be scraped with setting annotations in service.yamls (http://fabric8.io/guide/annotations.html#management-annotations) 
 - performance test with 
   - pylot (http://www.pylot.org/gettingstarted.html)
   - siege (https://www.joedog.org/siege-home/)
